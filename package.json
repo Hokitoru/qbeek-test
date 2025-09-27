@@ -1,0 +1,44 @@
+{
+  "name": "qbeek-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "compose:dev:up": "docker compose -f docker-compose-dev.yml up -d",
+    "compose:dev:down": "docker compose -f docker-compose-dev.yml down",
+    "compose:up": "docker compose up -d --build",
+    "compose:down": "docker compose down",
+    "tsc:check": "tsc --noEmit",
+    "eslint-fix": "eslint src/**/*.{ts,js} --fix"
+  },
+  "keywords": [],
+  "author": "hokitoru",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@dotenvx/dotenvx": "^1.51.0",
+    "bcrypt": "^6.0.0",
+    "express": "^5.1.0",
+    "jose": "^6.1.0",
+    "pg": "^8.16.3",
+    "postgres": "^3.4.7",
+    "reflect-metadata": "^0.2.2",
+    "tsx": "^4.20.5",
+    "typeorm": "^0.3.27",
+    "uuidv4": "^6.2.13",
+    "zod": "^4.1.11"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.5.2",
+    "eslint": "^9.36.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "prettier": "^3.6.2",
+    "typescript-eslint": "^8.44.1"
+  }
+}
